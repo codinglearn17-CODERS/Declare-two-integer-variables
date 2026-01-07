@@ -1,0 +1,20 @@
+#include<iostream>
+using namespace std;
+
+int main() {
+    // Declare two integer variables
+    int x , y ; 
+
+    cout << "Enter a value for x :";   // promt the user to enter two integer values
+    cin >> x;                            
+    cout <<"Enter a value for y :";
+    cin>> y;
+    cout << "The sum of " << x << " and " << y << " is " << x + y << endl;                // Print sum,subtraction,product,average and remainder of two integer variables
+    cout << y <<  "subtracted from " << x << " is " << x - y << endl;                                        
+    cout << "The product of " << x << " and " << y << " is " << x * y << endl;
+    cout << "The average of " << x << " and " << y << " is " << (x + y)/2.0 << endl;
+    cout << "The remainder of " << x << " is " << " divided by " << y << " is " << x/y  << endl;
+    
+return 0 ;
+
+}
